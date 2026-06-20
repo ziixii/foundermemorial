@@ -1,0 +1,5 @@
+research/
+archive/
+*.md
+.git
+node_modules
